@@ -1,0 +1,14 @@
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+*.class
+.idea/
+*.iml
+.DS_Store
+
+# Docker Volumes (Crucial: Don't upload database files!)
+db_data/
+
+# Logs
+logs/
+*.log
